@@ -1,0 +1,31 @@
+Order ID,Customer Name,Age,Gender,Product Name,Category,Quantity,Unit Price,Total Amount,Order Date,Payment Method,City,Customer Rating,Discount (%),Order Status
+ORD001,Ali Khan,24,Male,Laptop,Electronics,2,85000,161500,2026-01-05,Credit Card,Lahore,4.5,5,Delivered
+ORD002,Sara Ahmed,29,Female,Smartphone,Electronics,1,65000,65000,2026-01-07,Cash on Delivery,Karachi,4.8,0,Delivered
+ORD003,Hassan Raza,35,Male,Office Chair,Furniture,4,12000,45600,2026-01-10,Debit Card,Islamabad,4.2,5,Delivered
+ORD004,Ayesha Malik,27,Female,Headphones,Electronics,3,8500,24225,2026-01-12,Easypaisa,Lahore,4.6,5,Delivered
+ORD005,Usman Tariq,41,Male,Refrigerator,Appliances,1,145000,130500,2026-01-15,Credit Card,Faisalabad,4.0,10,Delivered
+ORD006,Hira Shah,23,Female,Dining Table,Furniture,2,35000,66500,2026-01-18,Bank Transfer,Multan,4.7,5,Delivered
+ORD007,Bilal Ahmed,31,Male,Running Shoes,Fashion,5,7500,35625,2026-01-20,Cash on Delivery,Lahore,4.3,5,Delivered
+ORD008,Maham Ali,26,Female,Smart Watch,Electronics,2,18000,34200,2026-01-22,Easypaisa,Rawalpindi,4.9,5,Delivered
+ORD009,Ahmed Hassan,38,Male,Washing Machine,Appliances,1,95000,85500,2026-01-25,Credit Card,Karachi,4.1,10,Delivered
+ORD010,Laiba Noor,22,Female,Backpack,Fashion,4,4500,17100,2026-01-28,Cash on Delivery,Islamabad,4.5,5,Delivered
+ORD011,Saad Iqbal,45,Male,Television,Electronics,2,78000,140400,2026-02-02,Debit Card,Lahore,4.4,10,Delivered
+ORD012,Zoya Khan,30,Female,Sofa,Furniture,1,90000,81000,2026-02-05,Bank Transfer,Karachi,4.8,10,Delivered
+ORD013,Farhan Ali,28,Male,Microwave Oven,Appliances,3,22000,59400,2026-02-08,Easypaisa,Rawalpindi,4.2,10,Delivered
+ORD014,Komal Riaz,25,Female,Dress,Fashion,3,6500,18525,2026-02-11,Credit Card,Lahore,4.6,5,Delivered
+ORD015,Danish Shah,33,Male,Gaming Laptop,Electronics,1,155000,147250,2026-02-14,Credit Card,Islamabad,4.9,5,Delivered
+ORD016,Anum Fatima,37,Female,Bookshelf,Furniture,2,18000,32400,2026-02-17,Cash on Delivery,Faisalabad,4.0,10,Delivered
+ORD017,Rehan Malik,29,Male,Air Conditioner,Appliances,2,115000,207000,2026-02-20,Bank Transfer,Multan,4.7,10,Delivered
+ORD018,Maryam Saeed,21,Female,Handbag,Fashion,4,9000,32400,2026-02-23,Easypaisa,Karachi,4.4,10,Delivered
+ORD019,Arham Khan,34,Male,Tablet,Electronics,3,42000,119700,2026-02-26,Debit Card,Lahore,4.3,5,Delivered
+ORD020,Sana Javed,27,Female,Bed,Furniture,1,75000,67500,2026-03-01,Credit Card,Islamabad,4.8,10,Delivered
+ORD021,Huzaifa Ahmed,40,Male,Refrigerator,Appliances,2,145000,261000,2026-03-04,Bank Transfer,Karachi,4.6,10,Delivered
+ORD022,Mehwish Tariq,32,Female,Jeans,Fashion,5,5500,26125,2026-03-07,Cash on Delivery,Lahore,4.1,5,Shipped
+ORD023,Shahzaib Raza,26,Male,Monitor,Electronics,2,35000,66500,2026-03-10,Debit Card,Rawalpindi,4.5,5,Delivered
+ORD024,Iqra Hassan,24,Female,Office Desk,Furniture,3,25000,71250,2026-03-13,Easypaisa,Faisalabad,4.7,5,Delivered
+ORD025,Abdullah Khan,36,Male,Air Fryer,Appliances,4,16000,57600,2026-03-16,Credit Card,Multan,4.2,10,Shipped
+ORD026,Alina Aslam,28,Female,Sneakers,Fashion,2,8500,16150,2026-03-19,Easypaisa,Karachi,4.9,5,Delivered
+ORD027,Owais Ahmed,43,Male,Smartphone,Electronics,2,65000,123500,2026-03-22,Credit Card,Lahore,4.6,5,Delivered
+ORD028,Rabia Noor,31,Female,Refrigerator,Appliances,1,145000,137750,2026-03-25,Bank Transfer,Islamabad,4.3,5,Delivered
+ORD029,Asad Iqbal,39,Male,Bookshelf,Furniture,4,18000,64800,2026-03-28,Cash on Delivery,Multan,4.0,10,Processing
+ORD030,Eman Zahid,23,Female,Smart Watch,Electronics,5,18000,85500,2026-03-31,Easypaisa,Lahore,4.8,5,Delivered
